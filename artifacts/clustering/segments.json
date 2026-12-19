@@ -1,0 +1,86 @@
+{
+  "annee_reference": 2026,
+  "variables_entree": [
+    "prix",
+    "age",
+    "kilometrage"
+  ],
+  "k": 4,
+  "silhouette": 0.2744416758892074,
+  "mediane_imputation_kilometrage": 90000.0,
+  "note_kilometrage": "Statistiques de km calculées sur les valeurs renseignées uniquement ; part de km imputés fournie séparément.",
+  "segments": {
+    "2": {
+      "nom": "Entrée de gamme — véhicules d'âge moyen, kilométrage moyen",
+      "description": "Véhicules d'âge moyen (4 ans en médiane), kilométrage moyen (88 000 km en médiane), prix médian 169 000 DH (moitié centrale entre 140 000 et 215 000 DH). Marques fréquentes : Dacia (995), Renault (961), Peugeot (853).",
+      "annonces": 7521,
+      "prix_median": 169000.0,
+      "prix_moyen": 176954.75442095465,
+      "prix_q1": 140000.0,
+      "prix_q3": 215000.0,
+      "age_moyen": 4.447546868767451,
+      "age_median": 4.0,
+      "km_moyen_renseigne": 84647.50405531179,
+      "km_median_renseigne": 88000.0,
+      "part_km_imputes_pct": 0.0,
+      "part_premium_pct": 2.0343039489429597,
+      "marques_principales": "Dacia (995), Renault (961), Peugeot (853)"
+    },
+    "1": {
+      "nom": "Économique — véhicules d'âge moyen, kilométrage élevé",
+      "description": "Véhicules d'âge moyen (5 ans en médiane), kilométrage élevé (160 000 km en médiane), prix médian 200 000 DH (moitié centrale entre 145 000 et 267 000 DH). Marques fréquentes : Volkswagen (668), Renault (591), Dacia (537).",
+      "annonces": 4953,
+      "prix_median": 200000.0,
+      "prix_moyen": 214327.30991318394,
+      "prix_q1": 145000.0,
+      "prix_q3": 267000.0,
+      "age_moyen": 5.063194023823945,
+      "age_median": 5.0,
+      "km_moyen_renseigne": 169154.33817888147,
+      "km_median_renseigne": 160000.0,
+      "part_km_imputes_pct": 0.0,
+      "part_premium_pct": 13.46658590753079,
+      "marques_principales": "Volkswagen (668), Renault (591), Dacia (537)"
+    },
+    "3": {
+      "nom": "Milieu de gamme — véhicules récents, faible kilométrage",
+      "description": "Véhicules récents (2 ans en médiane), faible kilométrage (35 000 km en médiane), prix médian 225 000 DH (moitié centrale entre 168 000 et 290 000 DH). Marques fréquentes : Dacia (731), Renault (694), Hyundai (598).",
+      "annonces": 5280,
+      "prix_median": 225000.0,
+      "prix_moyen": 251380.78825757577,
+      "prix_q1": 168000.0,
+      "prix_q3": 290000.0,
+      "age_moyen": 1.687121212121212,
+      "age_median": 2.0,
+      "km_moyen_renseigne": 39112.8,
+      "km_median_renseigne": 35000.0,
+      "part_km_imputes_pct": 0.0,
+      "part_premium_pct": 7.670454545454546,
+      "marques_principales": "Dacia (731), Renault (694), Hyundai (598)"
+    },
+    "0": {
+      "nom": "Haut de gamme — véhicules d'âge moyen, kilométrage moyen",
+      "description": "Véhicules d'âge moyen (4 ans en médiane), kilométrage moyen (90 000 km en médiane), prix médian 420 000 DH (moitié centrale entre 350 000 et 575 000 DH). Marques fréquentes : Mercedes-Benz (933), Volkswagen (783), Audi (720).",
+      "annonces": 4237,
+      "prix_median": 420000.0,
+      "prix_moyen": 517628.83478876564,
+      "prix_q1": 350000.0,
+      "prix_q3": 575000.0,
+      "age_moyen": 4.024309653056408,
+      "age_median": 4.0,
+      "km_moyen_renseigne": 88538.75171111636,
+      "km_median_renseigne": 90000.0,
+      "part_km_imputes_pct": 0.0,
+      "part_premium_pct": 62.42624498465895,
+      "marques_principales": "Mercedes-Benz (933), Volkswagen (783), Audi (720)"
+    }
+  },
+  "ordre_par_prix": [
+    2,
+    1,
+    3,
+    0
+  ],
+  "random_state": 42,
+  "version_sklearn": "1.9.1"
+}

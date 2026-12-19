@@ -1,0 +1,16 @@
+[project]
+name = "prix-de-voiture-occasion-maroc"
+version = "0.1.0"
+description = "Etude de l'influence de la marque, l'âge, la ville et le kilométrage dans le prix d'une voiture d'occasion au Maroc"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+    "joblib>=1.4",
+    "matplotlib>=3.9",
+    "streamlit>=1.40",
+]
